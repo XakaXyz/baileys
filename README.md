@@ -1,4 +1,4 @@
-# <div align='center'>satxzy</div>
+# <div align='center'>xakaxyz</div>
 
 <p align="center">
 
@@ -26,7 +26,7 @@ Already have a bot built on the original `@whiskeysockets/baileys` and don't wan
 name points to this fork:
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "github:satxzy/baileys"
+  "@whiskeysockets/baileys": "github:xakaxyz/baileys"
 }
 ```
 With this alias, keep using `require('@whiskeysockets/baileys')` in your code as-is — npm will
@@ -34,7 +34,7 @@ resolve it to this fork under the hood.
 
 You can also pin to a specific branch or commit:
 ```bash
-npm install "@whiskeysockets/baileys": "github:satxzy/baileys"
+npm install "@whiskeysockets/baileys": "github:xakaxyz/baileys"
 ```
 
 ## Import
@@ -144,14 +144,14 @@ logged into the same account). It does not affect delivery to the recipient.
 ```javascript
 // Sent to the recipient, but NOT synced to your other devices
 await client.relayMessage(m.chat, {
-  conversation: "Hello from satxzy"
+  conversation: "Hello from xakaxyz"
 }, {
   noSelfSync: true
 });
 
 // Sent to the recipient AND synced to your other devices (default behavior)
 await client.relayMessage(m.chat, {
-  conversation: "Hello from satxzy"
+  conversation: "Hello from xakaxyz"
 }, {
   noSelfSync: false
 });
@@ -167,7 +167,7 @@ await client.sendMessage(m.chat, {
 ## Send an orderMessage
 ```javascript
 const fs = require('fs');
-const thumbnail = fs.readFileSync('./satxzy.jpg');
+const thumbnail = fs.readFileSync('./xakaxyz.jpg');
 
 await client.sendMessage(m.chat, {
   thumbnail,
@@ -282,7 +282,7 @@ await client.sendText(m.chat, "Hello!", {
 
 ## Send image
 ```javascript
-await client.sendImage(m.chat, { url: "./satxzy.jpg" }, "Caption", {
+await client.sendImage(m.chat, { url: "./xakaxyz.jpg" }, "Caption", {
   contextInfo: {
     mentionedJid: [m.chat]
   }
@@ -318,7 +318,7 @@ await client.sendVideo(m.chat, { url: "./video.mp4" }, "Caption", {
 
 ## Send audio
 ```javascript
-await client.sendAudio(m.chat, { url: "./satxzy.mp3" }, {
+await client.sendAudio(m.chat, { url: "./xakaxyz.mp3" }, {
   contextInfo: {
     mentionedJid: [m.chat]
   }
@@ -417,10 +417,10 @@ The newsletter implementation is the one from WaBail (`lib/Socket/newsletter.js`
 - Reply to `msg.key.remoteJid` as-is. In private chats it can be `@lid`; the phone-number form is in `msg.key.remoteJidAlt`.
 - In groups the sender is `msg.key.participant` (alt in `msg.key.participantAlt`).
 - If a send to a user cannot resolve any of the recipient's devices, `relayMessage` now throws `421` instead of silently reporting success.
-
+- 
 # Credits
 
-satxzy is a fork of [Baileys](https://github.com/WhiskeySockets/Baileys), originally created by
+xakaxyz is a fork of [Baileys](https://github.com/WhiskeySockets/Baileys), originally created by
 [Adhiraj Singh](https://github.com/adiwajshing) and maintained by the WhiskeySockets community.
 All credit for the underlying protocol implementation goes to the original authors and contributors.
 See [LICENSE](LICENSE) for the full license text and copyright notices.
